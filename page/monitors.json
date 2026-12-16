@@ -3,6 +3,12 @@
   "target": 99.5,
   "monitors": [
     {
+      "slug": "platform",
+      "name": "Platform",
+      "url": "https://www.instama.co/api/health",
+      "covered": true
+    },
+    {
       "slug": "sign-in",
       "name": "Sign-in",
       "url": "https://www.instama.co/app/auth/login",

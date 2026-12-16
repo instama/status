@@ -3,6 +3,11 @@ owner: instama
 repo: status
 
 sites:
+  - name: Platform
+    slug: platform
+    url: https://www.instama.co/api/health
+    expectedStatusCodes: [200]
+    maxResponseTime: 8000
   - name: Sign-in
     slug: sign-in
     url: https://www.instama.co/app/auth/login
