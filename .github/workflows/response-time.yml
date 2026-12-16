@@ -1,0 +1,29 @@
+# Written by the Instama monorepo (apps/status-page/repo): change it there and export. Every action is pinned to a
+# commit, read before it is moved; the workflow token can write this repository and nothing else.
+name: Response Time CI
+on:
+  schedule:
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: upptime
+  cancel-in-progress: false
+jobs:
+  run:
+    name: Response Time CI
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Upptime response-time
+        uses: upptime/uptime-monitor@74f0683383384927e064d76a5f21f340d6af36fc # v1.46.5
+        with:
+          command: "response-time"
+        env:
+          GH_PAT: ${{ github.token }}
+          SECRETS_CONTEXT: "{}"

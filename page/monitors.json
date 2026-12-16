@@ -1,0 +1,24 @@
+{
+  "repo": "instama/status",
+  "target": 99.5,
+  "monitors": [
+    {
+      "slug": "sign-in",
+      "name": "Sign-in",
+      "url": "https://www.instama.co/app/auth/login",
+      "covered": true
+    },
+    {
+      "slug": "api",
+      "name": "API and AI assistants",
+      "url": "https://www.instama.co/.well-known/oauth-authorization-server",
+      "covered": true
+    },
+    {
+      "slug": "website",
+      "name": "Website",
+      "url": "https://www.instama.co/en-us",
+      "covered": false
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# Written by the Instama monorepo (apps/status-page/monitors.mjs): change it there and export.
+owner: instama
+repo: status
+
+sites:
+  - name: Sign-in
+    slug: sign-in
+    url: https://www.instama.co/app/auth/login
+    expectedStatusCodes: [200]
+    maxResponseTime: 8000
+  - name: API and AI assistants
+    slug: api
+    url: https://www.instama.co/.well-known/oauth-authorization-server
+    expectedStatusCodes: [200]
+    maxResponseTime: 8000
+  - name: Website
+    slug: website
+    url: https://www.instama.co/en-us
+    expectedStatusCodes: [200]
+    maxResponseTime: 8000
+
+# the page is our own (page/build.mjs, the Page workflow); Upptime only keeps the README's table
+status-website:
+  cname: status.instama.co
+  name: Instama
+
+skipDescriptionUpdate: true
+skipTopicsUpdate: true
+skipHomepageUpdate: true
+skipPoweredByReadme: true
