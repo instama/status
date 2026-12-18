@@ -1,0 +1,243 @@
+{
+  "home": "https://www.instama.co/en-us",
+  "logo": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"93\" height=\"16\" aria-hidden=\"true\" viewBox=\"0 0 1000 170\" fill=\"none\"><path d=\"M170.59 160.363C136.107 180.201 92.015 168.429 72.1066 134.068L134.542 98.1477L170.59 160.363Z\" fill=\"currentColor\"></path><path d=\"M160.931 0.0120854C180.839 34.3728 169.025 78.3095 134.542 98.1477L98.4952 35.9322L160.931 0.0120854Z\" fill=\"currentColor\"></path><path d=\"M0.0119938 9.63674C34.4943 -10.2014 78.5868 1.57155 98.4952 35.9322L36.0593 71.8523L0.0119938 9.63674Z\" fill=\"currentColor\"></path><path d=\"M9.67091 169.988C-10.2375 135.627 1.57697 91.6905 36.0593 71.8523L72.1066 134.068L9.67091 169.988Z\" fill=\"currentColor\"></path><path d=\"M929.707 164.524C917.74 164.524 908.151 161.795 900.942 156.335C893.876 150.731 890.344 143.044 890.344 133.274C890.344 123.504 893.3 115.817 899.211 110.213C905.123 104.61 914.423 100.587 927.112 98.144L966.692 90.6008C966.692 81.6926 964.601 75.0833 960.42 70.7729C956.382 66.3188 950.254 64.0917 942.036 64.0917C934.826 64.0917 929.059 65.744 924.733 69.0487C920.407 72.2097 917.523 76.9511 916.082 83.2731L892.29 81.7644C894.453 70.1263 899.86 61.0744 908.512 54.6088C917.307 47.9995 928.482 44.6948 942.036 44.6948C957.464 44.6948 969.215 48.7897 977.29 56.9795C985.509 65.1693 989.618 76.8075 989.618 91.8939V136.507C989.618 139.237 990.123 141.176 991.132 142.326C992.141 143.332 993.728 143.834 995.89 143.834H1000V161.938C998.99 162.082 997.693 162.226 996.107 162.369C994.665 162.513 993.151 162.585 991.565 162.585C983.634 162.585 977.722 160.717 973.829 156.981C970.08 153.102 968.206 146.636 968.206 137.584L970.585 138.662C968.999 146.133 964.385 152.312 956.743 157.197C949.101 162.082 940.089 164.524 929.707 164.524ZM933.601 146.421C940.377 146.421 946.217 145.128 951.12 142.541C956.166 139.811 959.987 136.076 962.583 131.334C965.322 126.593 966.692 121.205 966.692 115.17V107.842L933.168 114.308C926.391 115.601 921.489 117.613 918.461 120.343C915.577 123.073 914.135 126.665 914.135 131.119C914.135 136.004 915.793 139.811 919.11 142.541C922.57 145.128 927.4 146.421 933.601 146.421Z\" fill=\"currentColor\"></path><path d=\"M716.662 47.2811H737.642L738.291 75.7298L735.695 74.8678C736.993 68.6895 739.228 63.3733 742.4 58.9192C745.716 54.3214 749.754 50.8012 754.512 48.3587C759.27 45.9161 764.461 44.6948 770.084 44.6948C779.889 44.6948 787.892 47.4247 794.092 52.8846C800.292 58.3445 804.185 65.9596 805.771 75.7298H802.094C803.969 65.8159 807.934 58.2008 813.99 52.8846C820.046 47.4247 827.832 44.6948 837.349 44.6948C845.279 44.6948 852.128 46.419 857.896 49.8673C863.663 53.172 867.989 58.0571 870.873 64.5228C873.901 70.9884 875.414 78.8908 875.414 88.2301V161.938H852.488V93.8336C852.488 83.776 850.686 76.3046 847.081 71.4194C843.477 66.3906 837.997 63.8762 830.644 63.8762C825.886 63.8762 821.704 65.0975 818.099 67.54C814.495 69.9826 811.683 73.5746 809.664 78.3161C807.79 82.9139 806.853 88.3737 806.853 94.6957V161.938H785.008V94.6957C785.008 84.6381 783.278 77.023 779.817 71.8505C776.501 66.5343 771.094 63.8762 763.596 63.8762C758.693 63.8762 754.44 65.0975 750.835 67.54C747.23 69.9826 744.419 73.5746 742.4 78.3161C740.525 82.9139 739.588 88.3737 739.588 94.6957V161.938H716.662V47.2811Z\" fill=\"currentColor\"></path><path d=\"M632.512 164.524C620.544 164.524 610.956 161.795 603.746 156.335C596.681 150.731 593.148 143.044 593.148 133.274C593.148 123.504 596.104 115.817 602.016 110.213C607.928 104.61 617.228 100.587 629.917 98.144L669.497 90.6008C669.497 81.6926 667.406 75.0833 663.224 70.7729C659.187 66.3188 653.059 64.0917 644.84 64.0917C637.631 64.0917 631.863 65.744 627.538 69.0487C623.212 72.2097 620.328 76.9511 618.886 83.2731L595.095 81.7644C597.258 70.1263 602.665 61.0744 611.316 54.6088C620.112 47.9995 631.287 44.6948 644.84 44.6948C660.269 44.6948 672.02 48.7897 680.095 56.9795C688.313 65.1693 692.423 76.8075 692.423 91.8939V136.507C692.423 139.237 692.927 141.176 693.937 142.326C694.946 143.332 696.532 143.834 698.695 143.834H702.804V161.938C701.795 162.082 700.497 162.226 698.911 162.369C697.469 162.513 695.955 162.585 694.369 162.585C686.439 162.585 680.527 160.717 676.634 156.981C672.885 153.102 671.011 146.636 671.011 137.584L673.39 138.662C671.804 146.133 667.19 152.312 659.548 157.197C651.906 162.082 642.894 164.524 632.512 164.524ZM636.405 146.421C643.182 146.421 649.022 145.128 653.924 142.541C658.971 139.811 662.792 136.076 665.387 131.334C668.127 126.593 669.497 121.205 669.497 115.17V107.842L635.973 114.308C629.196 115.601 624.293 117.613 621.265 120.343C618.382 123.073 616.94 126.665 616.94 131.119C616.94 136.004 618.598 139.811 621.914 142.541C625.375 145.128 630.205 146.421 636.405 146.421Z\" fill=\"currentColor\"></path><path d=\"M563.494 161.938C552.535 161.938 544.461 159.424 539.27 154.395C534.079 149.366 531.484 141.535 531.484 130.903V20.3408H554.41V129.179C554.41 134.351 555.491 138.015 557.654 140.17C559.961 142.182 563.566 143.188 568.468 143.188H584.906V161.938H563.494ZM513.965 47.2809H584.906V66.0313H513.965V47.2809Z\" fill=\"currentColor\"></path><path d=\"M461.489 164.524C450.963 164.524 441.879 162.944 434.237 159.783C426.739 156.478 420.899 151.952 416.718 146.205C412.681 140.314 410.374 133.489 409.797 125.731L433.588 124.653C434.597 131.262 437.337 136.363 441.807 139.955C446.421 143.547 452.982 145.343 461.489 145.343C468.842 145.343 474.538 144.194 478.575 141.895C482.757 139.452 484.847 135.788 484.847 130.903C484.847 128.03 484.126 125.659 482.685 123.791C481.243 121.923 478.575 120.343 474.682 119.05C470.789 117.613 465.021 116.248 457.379 114.955C446.133 112.943 437.193 110.501 430.56 107.627C424.072 104.61 419.458 100.946 416.718 96.6354C413.978 92.1813 412.609 86.7214 412.609 80.2558C412.609 69.6234 416.646 61.0744 424.72 54.6088C432.795 47.9995 444.114 44.6948 458.677 44.6948C472.808 44.6948 483.91 48.215 491.985 55.2553C500.204 62.152 505.178 71.2039 506.908 82.411L483.333 83.7041C482.18 77.5259 479.44 72.7125 475.115 69.2642C470.933 65.6722 465.382 63.8762 458.461 63.8762C451.251 63.8762 445.772 65.313 442.023 68.1866C438.274 70.9165 436.4 74.6522 436.4 79.3937C436.4 82.842 437.193 85.6438 438.779 87.799C440.509 89.9542 443.177 91.7502 446.781 93.187C450.53 94.4802 455.649 95.6296 462.138 96.6354C474.105 98.6469 483.406 101.089 490.038 103.963C496.671 106.837 501.429 110.429 504.313 114.739C507.197 118.906 508.639 124.222 508.639 130.688C508.639 141.32 504.241 149.654 495.445 155.688C486.794 161.579 475.475 164.524 461.489 164.524Z\" fill=\"currentColor\"></path><path d=\"M300.324 47.2811H321.304L322.169 77.8851L319.357 76.3764C321.232 65.744 325.485 57.8416 332.118 52.6691C338.895 47.3529 347.114 44.6948 356.774 44.6948C369.175 44.6948 378.763 48.7179 385.54 56.764C392.317 64.6664 395.705 75.1551 395.705 88.2301V161.938H372.779V95.1267C372.779 84.7817 371.049 77.023 367.589 71.8505C364.128 66.5343 358.432 63.8762 350.502 63.8762C342.139 63.8762 335.506 66.6061 330.604 72.066C325.702 77.5259 323.25 85.2128 323.25 95.1267V161.938H300.324V47.2811Z\" fill=\"currentColor\"></path><path d=\"M256.595 47.2812H279.521V161.938H256.595V47.2812ZM256.162 7.84082H280.17V30.686H256.162V7.84082Z\" fill=\"currentColor\"></path></svg>",
+  "login": {
+    "label": "Sign in",
+    "href": "https://www.instama.co/app/auth/login"
+  },
+  "start": {
+    "label": "Try for free",
+    "href": "https://www.instama.co/en-us/start"
+  },
+  "pricing": {
+    "icon": "tag",
+    "title": "Pricing",
+    "href": "https://www.instama.co/en-us/pricing",
+    "page": true
+  },
+  "menus": [
+    {
+      "id": "platform",
+      "label": "Platform",
+      "items": [
+        {
+          "icon": "workflow",
+          "title": "The complete workflow",
+          "text": "From briefing to publication.",
+          "href": "https://www.instama.co/en-us/platform",
+          "page": true
+        },
+        {
+          "icon": "sparkles",
+          "title": "Create assets",
+          "text": "Made just the way you want.",
+          "href": "https://www.instama.co/en-us/platform#assets"
+        },
+        {
+          "icon": "versions",
+          "title": "Versions and approval",
+          "text": "Feedback with the asset itself.",
+          "href": "https://www.instama.co/en-us/platform#hub"
+        },
+        {
+          "icon": "cpu",
+          "title": "AI models",
+          "text": "The latest, on your terms.",
+          "href": "https://www.instama.co/en-us/platform#models"
+        },
+        {
+          "icon": "layers",
+          "title": "Makers & marketers",
+          "text": "One design, two views.",
+          "href": "https://www.instama.co/en-us/makers-and-marketers",
+          "page": true
+        },
+        {
+          "icon": "brand",
+          "title": "Brand intelligence",
+          "text": "Your brand as the foundation.",
+          "href": "https://www.instama.co/en-us/brand-intelligence",
+          "page": true
+        },
+        {
+          "icon": "network",
+          "title": "For agencies",
+          "text": "Your platform, every client.",
+          "href": "https://www.instama.co/en-us/agencies",
+          "page": true
+        },
+        {
+          "icon": "link",
+          "title": "Security and integrations",
+          "text": "Claude, ChatGPT and Figma.",
+          "href": "https://www.instama.co/en-us/integrations",
+          "page": true
+        }
+      ],
+      "feature": {
+        "title": "For makers and marketers",
+        "text": "Designers set up the design, marketers make what they need with it.",
+        "href": "https://www.instama.co/en-us/makers-and-marketers"
+      },
+      "more": {
+        "label": "See how it works",
+        "href": "https://www.instama.co/en-us/platform"
+      }
+    },
+    {
+      "id": "company",
+      "label": "Company",
+      "items": [
+        {
+          "icon": "users",
+          "title": "About us",
+          "text": "The team behind Instama.",
+          "href": "https://www.instama.co/en-us/about",
+          "page": true
+        },
+        {
+          "icon": "news",
+          "title": "Blog",
+          "text": "Our thinking on brands and AI.",
+          "href": "https://www.instama.co/en-us/about#blog"
+        },
+        {
+          "icon": "shield",
+          "title": "Trust center",
+          "text": "How we protect your brand and its data.",
+          "href": "https://www.instama.co/trust",
+          "page": true
+        },
+        {
+          "icon": "mail",
+          "title": "Contact",
+          "text": "Ask your question or book a demo.",
+          "href": "https://www.instama.co/en-us/contact",
+          "page": true
+        }
+      ],
+      "feature": {
+        "title": "Made by brand builders",
+        "text": "Years of experience in advertising, strategy and technology.",
+        "href": "https://www.instama.co/en-us/about"
+      },
+      "more": {
+        "label": "Try for free",
+        "href": "https://www.instama.co/en-us/start"
+      }
+    }
+  ],
+  "switch": {
+    "maker": "Maker",
+    "marketer": "Marketer"
+  },
+  "trust": [
+    {
+      "icon": "shield",
+      "title": "Trust center",
+      "href": "https://www.instama.co/trust"
+    },
+    {
+      "icon": "shield",
+      "title": "Security",
+      "href": "https://www.instama.co/trust/security"
+    },
+    {
+      "icon": "gauge",
+      "title": "Service levels",
+      "href": "https://www.instama.co/trust/service-levels"
+    },
+    {
+      "icon": "activity",
+      "title": "Status",
+      "href": "https://status.instama.co"
+    },
+    {
+      "icon": "lock",
+      "title": "Privacy",
+      "href": "https://www.instama.co/trust/privacy"
+    },
+    {
+      "icon": "cpu",
+      "title": "AI and your data",
+      "href": "https://www.instama.co/trust/ai"
+    },
+    {
+      "icon": "server",
+      "title": "Subprocessors",
+      "href": "https://www.instama.co/trust/subprocessors"
+    },
+    {
+      "icon": "clock",
+      "title": "Data lifecycle",
+      "href": "https://www.instama.co/trust/data"
+    },
+    {
+      "icon": "contract",
+      "title": "Data processing agreement",
+      "href": "https://www.instama.co/trust/dpa"
+    },
+    {
+      "icon": "bug",
+      "title": "Report a vulnerability",
+      "href": "https://www.instama.co/trust/disclosure"
+    },
+    {
+      "icon": "scale",
+      "title": "Terms and conditions",
+      "href": "https://www.instama.co/trust/terms"
+    }
+  ],
+  "footer": {
+    "legal": "Legal",
+    "trust": {
+      "label": "Trust center",
+      "href": "https://www.instama.co/trust"
+    },
+    "terms": {
+      "label": "Terms and conditions",
+      "href": "https://www.instama.co/trust/terms"
+    },
+    "privacy": {
+      "label": "Privacy statement",
+      "href": "https://www.instama.co/trust/privacy"
+    },
+    "trademarks": {
+      "label": "All trademarks mentioned are the property of their respective owners.",
+      "href": "https://www.instama.co/trust/terms#trademarks"
+    }
+  },
+  "icons": {
+    "activity": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-activity\" aria-hidden=\"true\"><path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"></path></svg>",
+    "brand": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-fingerprint-pattern lucide-fingerprint\" aria-hidden=\"true\"><path d=\"M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4\"></path><path d=\"M14 13.12c0 2.38 0 6.38-1 8.88\"></path><path d=\"M17.29 21.02c.12-.6.43-2.3.5-3.02\"></path><path d=\"M2 12a10 10 0 0 1 18-6\"></path><path d=\"M2 16h.01\"></path><path d=\"M21.8 16c.2-2 .131-5.354 0-6\"></path><path d=\"M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2\"></path><path d=\"M8.65 22c.21-.66.45-1.32.57-2\"></path><path d=\"M9 6.8a6 6 0 0 1 9 5.2v2\"></path></svg>",
+    "bug": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-bug\" aria-hidden=\"true\"><path d=\"M12 20v-9\"></path><path d=\"M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z\"></path><path d=\"M14.12 3.88 16 2\"></path><path d=\"M21 21a4 4 0 0 0-3.81-4\"></path><path d=\"M21 5a4 4 0 0 1-3.55 3.97\"></path><path d=\"M22 13h-4\"></path><path d=\"M3 21a4 4 0 0 1 3.81-4\"></path><path d=\"M3 5a4 4 0 0 0 3.55 3.97\"></path><path d=\"M6 13H2\"></path><path d=\"m8 2 1.88 1.88\"></path><path d=\"M9 7.13V6a3 3 0 1 1 6 0v1.13\"></path></svg>",
+    "clock": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-clock\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M12 6v6l4 2\"></path></svg>",
+    "contract": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-file-pen-line lucide-file-signature\" aria-hidden=\"true\"><path d=\"M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z\"></path><path d=\"M14.487 7.858A1 1 0 0 1 14 7V2\"></path><path d=\"M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516\"></path><path d=\"M8 18h1\"></path></svg>",
+    "cpu": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-cpu\" aria-hidden=\"true\"><path d=\"M12 20v2\"></path><path d=\"M12 2v2\"></path><path d=\"M17 20v2\"></path><path d=\"M17 2v2\"></path><path d=\"M2 12h2\"></path><path d=\"M2 17h2\"></path><path d=\"M2 7h2\"></path><path d=\"M20 12h2\"></path><path d=\"M20 17h2\"></path><path d=\"M20 7h2\"></path><path d=\"M7 20v2\"></path><path d=\"M7 2v2\"></path><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"></rect><rect x=\"8\" y=\"8\" width=\"8\" height=\"8\" rx=\"1\"></rect></svg>",
+    "gauge": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-gauge\" aria-hidden=\"true\"><path d=\"m12 14 4-4\"></path><path d=\"M3.34 19a10 10 0 1 1 17.32 0\"></path></svg>",
+    "layers": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-layers lucide-layers-3\" aria-hidden=\"true\"><path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\"></path><path d=\"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12\"></path><path d=\"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17\"></path></svg>",
+    "link": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-link-horizontal lucide-link-2\" aria-hidden=\"true\"><path d=\"M9 17H7A5 5 0 0 1 7 7h2\"></path><path d=\"M15 7h2a5 5 0 1 1 0 10h-2\"></path><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"></line></svg>",
+    "lock": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-lock\" aria-hidden=\"true\"><rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\"></rect><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"></path></svg>",
+    "mail": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-mail\" aria-hidden=\"true\"><path d=\"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7\"></path><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"></rect></svg>",
+    "network": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-network\" aria-hidden=\"true\"><rect x=\"16\" y=\"16\" width=\"6\" height=\"6\" rx=\"1\"></rect><rect x=\"2\" y=\"16\" width=\"6\" height=\"6\" rx=\"1\"></rect><rect x=\"9\" y=\"2\" width=\"6\" height=\"6\" rx=\"1\"></rect><path d=\"M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3\"></path><path d=\"M12 12V8\"></path></svg>",
+    "news": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-newspaper\" aria-hidden=\"true\"><path d=\"M15 18h-5\"></path><path d=\"M18 14h-8\"></path><path d=\"M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2\"></path><rect width=\"8\" height=\"4\" x=\"10\" y=\"6\" rx=\"1\"></rect></svg>",
+    "scale": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-scale\" aria-hidden=\"true\"><path d=\"M12 3v18\"></path><path d=\"m19 8 3 8a5 5 0 0 1-6 0zV7\"></path><path d=\"M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1\"></path><path d=\"m5 8 3 8a5 5 0 0 1-6 0zV7\"></path><path d=\"M7 21h10\"></path></svg>",
+    "server": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-server\" aria-hidden=\"true\"><rect width=\"20\" height=\"8\" x=\"2\" y=\"2\" rx=\"2\" ry=\"2\"></rect><rect width=\"20\" height=\"8\" x=\"2\" y=\"14\" rx=\"2\" ry=\"2\"></rect><line x1=\"6\" x2=\"6.01\" y1=\"6\" y2=\"6\"></line><line x1=\"6\" x2=\"6.01\" y1=\"18\" y2=\"18\"></line></svg>",
+    "shield": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-shield-check\" aria-hidden=\"true\"><path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"></path><path d=\"m9 12 2 2 4-4\"></path></svg>",
+    "sparkles": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-sparkles lucide-stars\" aria-hidden=\"true\"><path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\"></path><path d=\"M20 2v4\"></path><path d=\"M22 4h-4\"></path><circle cx=\"4\" cy=\"20\" r=\"2\"></circle></svg>",
+    "tag": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-tag\" aria-hidden=\"true\"><path d=\"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z\"></path><circle cx=\"7.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"></circle></svg>",
+    "users": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-building-complex lucide-building-2\" aria-hidden=\"true\"><path d=\"M10 12h4\"></path><path d=\"M10 8h4\"></path><path d=\"M14 21v-3a2 2 0 0 0-4 0v3\"></path><path d=\"M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2\"></path><path d=\"M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16\"></path></svg>",
+    "versions": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-git-branch\" aria-hidden=\"true\"><path d=\"M15 6a9 9 0 0 0-9 9V3\"></path><circle cx=\"18\" cy=\"6\" r=\"3\"></circle><circle cx=\"6\" cy=\"18\" r=\"3\"></circle></svg>",
+    "workflow": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-workflow\" aria-hidden=\"true\"><rect width=\"8\" height=\"8\" x=\"3\" y=\"3\" rx=\"2\"></rect><path d=\"M7 11v4a2 2 0 0 0 2 2h4\"></path><rect width=\"8\" height=\"8\" x=\"13\" y=\"13\" rx=\"2\"></rect></svg>"
+  },
+  "marks": {
+    "chevron": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg>",
+    "arrow": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-arrow-right\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m12 5 7 7-7 7\"></path></svg>",
+    "out": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-arrow-up-right\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"></path><path d=\"M7 17 17 7\"></path></svg>",
+    "menu": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg>",
+    "close": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-x\" aria-hidden=\"true\"><path d=\"M18 6 6 18\"></path><path d=\"m6 6 12 12\"></path></svg>",
+    "feed": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-rss\" aria-hidden=\"true\"><path d=\"M4 11a9 9 0 0 1 9 9\"></path><path d=\"M4 4a16 16 0 0 1 16 16\"></path><circle cx=\"5\" cy=\"19\" r=\"1\"></circle></svg>",
+    "back": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-left\" aria-hidden=\"true\"><path d=\"m15 18-6-6 6-6\"></path></svg>",
+    "calendar": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-calendar-days\" aria-hidden=\"true\"><path d=\"M8 2v3\"></path><path d=\"M16 2v3\"></path><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"></rect><path d=\"M3 9h18\"></path><path d=\"M8 13h.01\"></path><path d=\"M12 13h.01\"></path><path d=\"M16 13h.01\"></path><path d=\"M8 17h.01\"></path><path d=\"M12 17h.01\"></path><path d=\"M16 17h.01\"></path></svg>"
+  }
+}

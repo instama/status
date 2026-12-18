@@ -1,13 +1,14 @@
 /**
- * The page's HTML: the design of docs/plans/status-page.md §5 (the mockup in its header), as plain templates. Every
- * value is escaped here (`esc`) or was made HTML by `markdown`, which escapes first.
+ * The page's HTML, as plain templates: the website's header and footer around it (`chrome.mjs`), the page itself
+ * in the trust center's frame (the page, the trust center's subnav beside it). Every value is escaped here (`esc`)
+ * or was made HTML by `markdown`, which escapes first.
  */
+import { SITE, footer, header, mobileMenu, trustNav } from './chrome.mjs'
 import { esc } from './markdown.mjs'
 import { formatPercent } from './model.mjs'
 import { formatDate, formatDateTime, formatDayKey, formatDuration, formatMonth, formatShortDate, formatTime, formatWindow, monthKey } from './time.mjs'
 
-export const SITE = 'https://status.instama.co'
-const TRUST = 'https://www.instama.co/trust'
+export { SITE }
 const SERVICE_LEVELS = 'https://www.instama.co/trust/service-levels'
 
 const time = (date, format, text) => `<time datetime="${date.toISOString()}" data-f="${format}">${esc(text)}</time>`
@@ -25,13 +26,14 @@ const STATE = {
 }
 const OVERALL_TONE = { up: 'up', degraded: 'minor', partial: 'major', major: 'major', maintenance: 'info', none: 'none' }
 
-function layout({ title, description, body, model, path = '/' }) {
+function layout({ title, description, body, model, site, path = '/' }) {
   const repo = `https://github.com/${model.repo}`
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f4f7">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${SITE}${path}">
@@ -42,41 +44,42 @@ function layout({ title, description, body, model, path = '/' }) {
 <link rel="preload" href="/assets/fonts/InstamaDisplay-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
 <script src="/assets/time.js" defer></script>
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-<header class="wrap top">
-<a class="brand" href="/"><span class="brand-name">Instama</span><span class="brand-sub">Status</span></a>
-<nav aria-label="Instama" class="top-nav">
-<a class="nav" href="${TRUST}">Trust center</a>
-<a class="nav" href="${SERVICE_LEVELS}">Service levels</a>
-<a class="button" href="#subscribe">Subscribe</a>
-</nav>
-</header>
-<main class="wrap main">
+${mobileMenu(site)}
+${header(site)}
+<main class="main">
+<div class="shell">
+<a class="tc-back" href="${esc(site.footer.trust.href)}">${esc(site.footer.trust.label)}</a>
+<div class="frame">
+<div class="page">
 ${body}
-</main>
-<footer id="subscribe" class="foot">
-<div class="wrap foot-in">
+<div class="note" id="subscribe">
 <span>Measured from outside Instama's hosting, every five minutes. Every check is kept in public.</span>
-<nav aria-label="More" class="foot-nav">
+<nav aria-label="Follow the status" class="note-nav">
 <a class="nav" href="/feed.atom">Atom feed</a>
 <a class="nav" href="/status.json">status.json</a>
 <a class="nav" href="${repo}">History on GitHub</a>
-<a class="nav" href="${TRUST}">Trust center</a>
 </nav>
 </div>
-</footer>
+</div>
+${trustNav(site, path === '/')}
+</div>
+</div>
+</main>
+${footer(site, model.now.getFullYear())}
 </body>
 </html>
 `
 }
 
-const dot = (tone, ring = false) => `<span class="dot dot--${tone}${ring ? ' dot--ring' : ''}" aria-hidden="true"></span>`
+const dot = (tone) => `<span class="dot dot--${tone}" aria-hidden="true"></span>`
 
-function eyebrow(tone, text) {
-  return `<div class="eyebrow-row">${dot(tone, true)}<span class="eyebrow">${esc(text)}</span></div>`
-}
+/** A state as the trust center's pages say one: a small pill in the state's color. */
+const pill = (tone, text) => `<span class="state state--${tone}">${dot(tone)}${esc(text)}</span>`
 
 function updatesList(updates) {
   return `<div class="updates">${updates
@@ -94,8 +97,8 @@ function openIncident(incident) {
   const kind = incident.kind === 'down' ? 'Outage' : 'Degraded performance'
   const affects = incident.monitorNames.length ? ` · Affects ${esc(incident.monitorNames.join(', '))}` : ''
   return `<article class="card card--${tone} open-incident">
-<div class="stack-14">
-${eyebrow(tone, `${kind} · ${incident.state}`)}
+<div class="stack-16">
+${pill(tone, `${kind} · ${incident.state}`)}
 <h2 class="h1-sm"><a href="${incident.path}">${esc(incident.title)}</a></h2>
 <p class="meta">Started ${at(incident.start)}${affects}</p>
 </div>
@@ -103,10 +106,10 @@ ${updatesList(incident.updates)}
 </article>`
 }
 
-function maintenanceCard(w) {
+function maintenanceCard(w, site) {
   const affects = w.monitorNames.length ? ` · ${esc(w.monitorNames.join(', '))}` : ''
   return `<div class="card notice">
-<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#898b8f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2.5"></rect><path d="M3 9.5h18M8 2.5v4M16 2.5v4"></path></svg>
+${site.marks.calendar}
 <div class="notice-text">
 <span class="eyebrow">${w.ongoing ? 'Maintenance in progress' : 'Scheduled maintenance'}</span>
 <span class="notice-title">${esc(w.title)}</span>
@@ -160,7 +163,7 @@ function monthsTable(model) {
     })
     .join('\n')
   const targets = model.monitors.map((m) => `<td>${m.covered ? target : 'Not covered'}</td>`).join('')
-  return `<section class="stack-16">
+  return `<section class="stack-20">
 <div class="section-head"><h2 class="h2">Availability per month</h2><a class="nav nav-sm" href="${SERVICE_LEVELS}">Target ${target} a month</a></div>
 <div class="card scroll-x"><table class="t">
 <thead><tr><th scope="col">Month</th>${head}</tr></thead>
@@ -189,51 +192,49 @@ function incidentsByMonth(incidents) {
     groups.get(key).push(i)
   }
   return [...groups]
-    .map(([key, list]) => `<div class="stack-8"><span class="group">${esc(formatMonth(key))}</span><div class="card rows">${list.map(incidentRow).join('\n')}</div></div>`)
+    .map(([key, list]) => `<div class="stack-12"><span class="group">${esc(formatMonth(key))}</span><div class="card rows">${list.map(incidentRow).join('\n')}</div></div>`)
     .join('\n')
 }
 
-export function renderHome(model) {
+export function renderHome(model, site) {
   const tone = OVERALL_TONE[model.overall.state]
   const checked = model.checkedAt ? `Last checked ${at(model.checkedAt)}. ` : ''
   const since = model.now.getTime() - 90 * 86_400_000
   const recent = model.incidents.filter((i) => i.end && i.start.getTime() >= since)
   const body = `
 <section class="hero">
-${eyebrow(tone, model.overall.eyebrow)}
+${pill(tone, model.overall.eyebrow)}
 <h1 class="h1">${esc(model.overall.headline)}</h1>
 <p class="lede">${checked}Checked every five minutes.</p>
+<a class="btn btn--outline" href="/feed.atom">${site.marks.feed}Subscribe</a>
 </section>
 ${model.open.map(openIncident).join('\n')}
-${model.maintenance.map(maintenanceCard).join('\n')}
-<section class="stack-16">
+${model.maintenance.map((w) => maintenanceCard(w, site)).join('\n')}
+<section class="stack-20">
 <div class="section-head"><h2 class="h2">Systems</h2><span class="meta-sm">Last 90 days</span></div>
 <div class="card">${model.monitors.map(monitorRow).join('\n')}</div>
 </section>
 ${monthsTable(model)}
-<section class="stack-16">
+<section class="stack-20">
 <div class="section-head"><h2 class="h2">Past incidents</h2><a class="nav nav-sm" href="/incidents/">All incidents</a></div>
-${recent.length ? `<div class="stack-24">${incidentsByMonth(recent)}</div>` : '<div class="card empty">No incidents in the last 90 days.</div>'}
+${recent.length ? `<div class="stack-28">${incidentsByMonth(recent)}</div>` : '<div class="card empty">No incidents in the last 90 days.</div>'}
 </section>`
-  return layout({ title: 'Instama status', description: `${model.overall.headline}. Whether Instama works, measured from outside every five minutes.`, body, model })
+  return layout({ title: 'Instama status', description: `${model.overall.headline}. Whether Instama works, measured from outside every five minutes.`, body, model, site })
 }
 
-export function renderIncidents(model) {
+export function renderIncidents(model, site) {
   const closed = model.incidents
   const body = `
 <section class="hero">
-<a class="nav back" href="/">${backIcon}Status</a>
+<a class="nav back" href="/">${site.marks.back}Status</a>
 <h1 class="h1">Incidents</h1>
 <p class="lede">Every incident since the checks began, newest first.</p>
 </section>
-${closed.length ? `<div class="stack-24">${incidentsByMonth(closed)}</div>` : '<div class="card empty">No incidents yet.</div>'}`
-  return layout({ title: 'Incidents · Instama status', description: 'Every Instama incident, with its updates and postmortem.', body, model, path: '/incidents/' })
+${closed.length ? `<div class="stack-28">${incidentsByMonth(closed)}</div>` : '<div class="card empty">No incidents yet.</div>'}`
+  return layout({ title: 'Incidents · Instama status', description: 'Every Instama incident, with its updates and postmortem.', body, model, site, path: '/incidents/' })
 }
 
-const backIcon =
-  '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"></path></svg>'
-
-export function renderIncident(model, incident) {
+export function renderIncident(model, site, incident) {
   const tone = incident.end ? 'up' : incident.kind === 'down' ? 'major' : 'minor'
   const window = incident.end
     ? `${time(incident.start, 'date', formatDate(incident.start))}, ${time(incident.start, 'hm', formatTime(incident.start).replace(/ \S+$/, ''))}–${clock(incident.end)} · ${incident.kind === 'down' ? 'Down' : 'Degraded'} for ${esc(formatDuration(incident.end - incident.start))}`
@@ -241,7 +242,7 @@ export function renderIncident(model, incident) {
   const affects = incident.monitorNames.length ? ` · ${esc(incident.monitorNames.join(', '))}` : ''
   const pm = incident.postmortem
   const postmortem = pm
-    ? `<section class="card pad stack-24">
+    ? `<section class="card pad stack-28">
 <div class="section-head"><h2 class="h2">Postmortem</h2><span class="meta-sm">Published ${time(pm.at, 'date', formatDate(pm.at))}</span></div>
 ${pm.intro ? `<div class="prose">${pm.intro}</div>` : ''}
 ${pm.sections.length ? `<div class="pm-grid">${pm.sections.map((s) => `<div class="stack-6"><h3 class="h3">${esc(s.title)}</h3><div class="prose muted-prose">${s.html}</div></div>`).join('\n')}</div>` : ''}
@@ -249,12 +250,12 @@ ${pm.sections.length ? `<div class="pm-grid">${pm.sections.map((s) => `<div clas
     : ''
   const body = `
 <section class="hero hero--tight">
-<a class="nav back" href="/incidents/">${backIcon}All incidents</a>
-${eyebrow(tone, incident.end ? 'Resolved' : incident.state)}
+<a class="nav back" href="/incidents/">${site.marks.back}All incidents</a>
+${pill(tone, incident.end ? 'Resolved' : incident.state)}
 <h1 class="h1-sm">${esc(incident.title)}</h1>
 <p class="meta">${window}${affects}</p>
 </section>
-<section class="card pad stack-8">
+<section class="card pad stack-12">
 <h2 class="h2">Updates</h2>
 ${updatesList(incident.updates)}
 </section>
@@ -265,11 +266,12 @@ ${postmortem}
     description: incident.summary || incident.title,
     body,
     model,
+    site,
     path: incident.path,
   })
 }
 
-export function renderNotFound(model) {
+export function renderNotFound(model, site) {
   const body = `<section class="hero"><h1 class="h1">Not found</h1><p class="lede"><a href="/">Instama status</a></p></section>`
-  return layout({ title: 'Not found · Instama status', description: 'Not found.', body, model, path: '/404.html' })
+  return layout({ title: 'Not found · Instama status', description: 'Not found.', body, model, site, path: '/404.html' })
 }
