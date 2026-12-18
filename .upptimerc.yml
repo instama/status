@@ -24,6 +24,11 @@ sites:
     expectedStatusCodes: [200]
     maxResponseTime: 8000
 
+# every issue the checks open is assigned to the people who answer incidents (they hear it from GitHub)
+assignees:
+  - keesvandorp
+  - ragnahes
+
 # the page is our own (page/build.mjs, the Page workflow); Upptime only keeps the README's table
 status-website:
   cname: status.instama.co

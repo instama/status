@@ -19,7 +19,9 @@ Whether [Instama](https://www.instama.co) works, checked from outside our hostin
 ## How it works
 
 - **The checks** run as GitHub Actions in this repository ([Upptime](https://github.com/upptime/upptime)). A check
-  that changes a monitor's state is a commit here, so the history cannot be rewritten quietly.
+  that changes a monitor's state is a commit here, so the history cannot be rewritten quietly. They are started every
+  five minutes from Amazon Web Services in Ireland, outside Instama's hosting; GitHub's own schedule, which runs late
+  under load, is the backstop.
 - **An outage** opens an issue labelled `status` and the monitor's name; it is closed when the check passes again.
   The time in between is the time counted as down.
 - **The page** is built from this repository by `page/build.mjs` and published with GitHub Pages. Only what members
