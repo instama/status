@@ -37,7 +37,7 @@ function layout({ title, description, body, model, site, path = '/' }) {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${SITE}${path}">
-<link rel="icon" href="/assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-icon.png">
 <link rel="alternate" type="application/atom+xml" title="Instama status" href="/feed.atom">
