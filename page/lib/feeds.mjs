@@ -12,7 +12,7 @@ export function statusJson(model) {
       description: model.overall.headline,
       monitors: model.monitors.map((m) => ({ id: m.slug, name: m.name, status: m.state, uptime_90_days: m.uptime == null ? null : Number(m.uptime.toFixed(3)) })),
       incidents: model.open.map((i) => ({ id: i.number, title: i.title, status: i.state, impact: i.kind, monitors: i.monitors, started: i.start.toISOString(), url: `${SITE}${i.path}` })),
-      maintenance: model.maintenance.map((w) => ({ id: w.number, title: w.title, start: w.start.toISOString(), end: w.end.toISOString(), monitors: w.monitors })),
+      maintenance: model.maintenance.map((w) => ({ id: w.number, title: w.title, status: w.done ? 'completed' : w.ongoing ? 'in_progress' : 'scheduled', start: w.start.toISOString(), end: w.end.toISOString(), monitors: w.monitors })),
     },
     null,
     2,

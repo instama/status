@@ -111,7 +111,7 @@ function maintenanceCard(w, site) {
   return `<div class="card notice">
 ${site.marks.calendar}
 <div class="notice-text">
-<span class="eyebrow">${w.ongoing ? 'Maintenance in progress' : 'Scheduled maintenance'}</span>
+<span class="eyebrow">${w.done ? 'Maintenance completed' : w.ongoing ? 'Maintenance in progress' : 'Scheduled maintenance'}</span>
 <span class="notice-title">${esc(w.title)}</span>
 <span class="meta-sm">${time(w.start, 'window', formatWindow(w.start, w.end))}${affects}</span>
 ${w.html ? `<div class="notice-body">${w.html}</div>` : ''}

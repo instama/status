@@ -32,6 +32,9 @@ export const isTrusted = (item, responders = []) =>
 const isBot = (item) => item.user?.login === BOT
 const labelsOf = (issue) => (issue.labels ?? []).map((l) => (typeof l === 'string' ? l : l.name))
 
+/** How long a finished maintenance stays on the page, as "completed": a day. */
+export const MAINTENANCE_SHOWN_AFTER_MS = 24 * 60 * 60 * 1000
+
 /** `<!-- start: …, end: …, expectedDown: a, b -->` in a maintenance issue's body (Upptime's own format). */
 export function maintenanceWindow(body) {
   const block = /<!--([\s\S]*?)-->/.exec(body ?? '')
@@ -178,19 +181,25 @@ export function buildModel({ monitors, history = {}, issues = [], comments = [],
       if (!window) return null
       const touched = [...new Set([...window.expectedDown, ...window.expectedDegraded])].filter((s) => slugs.has(s))
       const text = String(issue.body).replace(/<!--[\s\S]*?-->/g, '').trim()
+      const end = window.end.getTime()
+      // a notice closed before its window ended was called off: the monitor closes one only after its end
+      const calledOff = issue.state !== 'open' && issue.closed_at != null && new Date(issue.closed_at).getTime() < end
       return {
         number: issue.number,
         title: issue.title,
         ...window,
         monitors: touched,
         monitorNames: touched.map(nameOf),
-        ongoing: window.start.getTime() <= t && t < window.end.getTime(),
+        ongoing: window.start.getTime() <= t && t < end,
+        // over, and still worth a visitor's eye: what was done, and that the platform is back (first maintenance,
+        // 2026-12-19: the notice left the page the moment its window ended, with the words "back at 23:07")
+        done: end <= t && t - end < MAINTENANCE_SHOWN_AFTER_MS && !calledOff,
         html: markdown(text),
         open: issue.state === 'open',
         url: issue.html_url,
       }
     })
-    .filter((m) => m && m.end.getTime() > t && (m.open || m.ongoing))
+    .filter((m) => m && (m.done || (m.end.getTime() > t && (m.open || m.ongoing))))
     .sort((a, b) => a.start - b.start)
 
   // --- monitors --------------------------------------------------------------------------------------------------
