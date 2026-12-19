@@ -49,6 +49,7 @@ export async function build({ repo: repoDir, out, data, dump, checkedAt, now }) 
     monitors: config.monitors,
     target: config.target,
     repo: config.repo,
+    responders: config.responders ?? [],
     history,
     issues: fetched.issues,
     comments: fetched.comments,

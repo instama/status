@@ -1,6 +1,10 @@
 {
   "repo": "instama/status",
   "target": 99.5,
+  "responders": [
+    "keesvandorp",
+    "ragnahes"
+  ],
   "monitors": [
     {
       "slug": "platform",

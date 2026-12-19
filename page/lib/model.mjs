@@ -20,7 +20,15 @@ const TRUSTED = new Set(['OWNER', 'MEMBER', 'COLLABORATOR'])
 const BOT = 'github-actions[bot]'
 const UPDATE_STATES = ['Investigating', 'Identified', 'Monitoring', 'Update', 'Resolved']
 
-export const isTrusted = (item) => TRUSTED.has(item.author_association) || item.user?.login === BOT
+/**
+ * Whose words reach the page: the checks, and the organisation's own people. GitHub says a person's association only
+ * to a reader who may see their membership: a member whose membership is private reads as CONTRIBUTOR or NONE to the
+ * workflow's token, which is how the page is built. So the responders are trusted by their login as well
+ * (`responders` in page/monitors.json: the people every incident is assigned to); found on the first maintenance
+ * notice, 2026-12-19, which the page left out.
+ */
+export const isTrusted = (item, responders = []) =>
+  TRUSTED.has(item.author_association) || item.user?.login === BOT || (item.user?.login != null && responders.includes(item.user.login))
 const isBot = (item) => item.user?.login === BOT
 const labelsOf = (issue) => (issue.labels ?? []).map((l) => (typeof l === 'string' ? l : l.name))
 
@@ -97,17 +105,18 @@ export function formatPercent(value) {
   return value >= 99.995 ? '100 %' : `${(Math.floor(value * 100) / 100).toFixed(2)} %`
 }
 
-export function buildModel({ monitors, history = {}, issues = [], comments = [], now = new Date(), checkedAt = null, target, repo }) {
+export function buildModel({ monitors, history = {}, issues = [], comments = [], now = new Date(), checkedAt = null, target, repo, responders = [] }) {
   const t = now.getTime()
   const slugs = new Set(monitors.map((m) => m.slug))
   const nameOf = (slug) => monitors.find((m) => m.slug === slug)?.name ?? slug
-  const trustedComments = comments.filter(isTrusted)
+  const trusted = (item) => isTrusted(item, responders)
+  const trustedComments = comments.filter(trusted)
   const commentsOf = (number) =>
     trustedComments.filter((c) => c.issue_number === number).sort((a, b) => new Date(a.created_at) - new Date(b.created_at))
 
   // --- incidents -------------------------------------------------------------------------------------------------
   const incidents = issues
-    .filter((issue) => !issue.pull_request && isTrusted(issue) && labelsOf(issue).includes('status'))
+    .filter((issue) => !issue.pull_request && trusted(issue) && labelsOf(issue).includes('status'))
     .map((issue) => {
       const labels = labelsOf(issue)
       const on = labels.filter((l) => slugs.has(l))
@@ -163,7 +172,7 @@ export function buildModel({ monitors, history = {}, issues = [], comments = [],
 
   // --- maintenance -----------------------------------------------------------------------------------------------
   const maintenance = issues
-    .filter((issue) => !issue.pull_request && isTrusted(issue) && labelsOf(issue).includes('maintenance'))
+    .filter((issue) => !issue.pull_request && trusted(issue) && labelsOf(issue).includes('maintenance'))
     .map((issue) => {
       const window = maintenanceWindow(issue.body)
       if (!window) return null
