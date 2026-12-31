@@ -4,18 +4,20 @@
     "url": "https://www.instama.co/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/www.instama.co.ico",
     "slug": "platform",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 483,
-    "timeDay": 199,
-    "timeWeek": 594,
-    "timeMonth": 483,
-    "timeYear": 483,
-    "dailyMinutesDown": {}
+    "time": 721,
+    "timeDay": 2717,
+    "timeWeek": 1058,
+    "timeMonth": 721,
+    "timeYear": 721,
+    "dailyMinutesDown": {
+      "2026-12-31": 0
+    }
   },
   {
     "name": "Sign-in",
